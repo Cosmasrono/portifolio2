@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Remove-Item \"c:\\\\Users\\\\Administrator\\\\Videos\\\\cosmas-rono-portfolio\\\\portfolio\\\\src\\\\app\\\\page.js\")",
+      "PowerShell(Get-NetTCPConnection -LocalPort 3001 -State Listen -ErrorAction SilentlyContinue | Select-Object LocalAddress, LocalPort, OwningProcess | ForEach-Object { $p = Get-Process -Id $_.OwningProcess -ErrorAction SilentlyContinue; [PSCustomObject]@{Port=$_.LocalPort; PID=$_.OwningProcess; Name=$p.Name} })",
+      "PowerShell(Stop-Process -Id 53356 -Force -ErrorAction SilentlyContinue)",
+      "PowerShell(Copy-Item \"c:\\\\Users\\\\Administrator\\\\Videos\\\\cosmas-rono-portfolio\\\\portfolio\\\\public\\\\iansoft logo.jpeg\" \"c:\\\\Users\\\\Administrator\\\\Videos\\\\cosmas-rono-portfolio\\\\portfolio\\\\public\\\\profile.jpeg\")",
+      "WebSearch",
+      "WebFetch(domain:unsplash.com)"
+    ]
+  }
+}
